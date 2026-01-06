@@ -1,0 +1,24 @@
+/* Google Sans Flex is now available via Google Fonts */
+/* We only strictly need Google Sans Flex now, but keeping others imported just in case doesn't hurt, 
+   though for performance it's better to clean up. I'll import just Google Sans Flex. */
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-slate-900 bg-slate-50 font-sans;
+  }
+
+  /* Apply Heavy Sans to Headings instead of Serif */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-sans font-black tracking-tight text-slate-900;
+  }
+}

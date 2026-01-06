@@ -1,7 +1,8 @@
 {
-  "name": "temp_project",
+  "name": "penpoint",
+  "description": "A glassmorphism-styled writing companion for SPM 1119 English candidates. Features vocabulary banks, format blueprints, practice prompts, and a focus timer.",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
